@@ -15,20 +15,15 @@ The ouput of int a = 100+3*5-10/5 ;
 = 13
 
 
-4. What is the output of code below
-
-Int a =0;
-For (int i=0;i<6;++i){
-	a=a+2;
-}
-(a/6)
-= 
+4. What is the output of code below 
+ 
 Int i = 0 -> a =2 
 Int i =1 -> a =4 
 Int i = 2 -> a =6
 Int i = 3 -> a = 8
 Int i = 4 -> a =10
 Int i = 5 -> a = 12
+
 The output of (a/6) is 2
 
 
