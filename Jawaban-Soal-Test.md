@@ -29,8 +29,11 @@ The output of (a/6) is 2
 The output is : 
 = 3566GoldenStreetMiami
 
+
  
 Flaky Test
+
+
 1.What is a flaky test?
 A flaky test is a test that both passes and fails periodically without any code changes. Flaky tests are definitely annoying but they can also be quite costly since they often require engineers to retrigger entire builds on CI and often waste a lot of time waiting for new builds to complete successfully.
 But the real cost of test flakiness is a lack of confidence in your tests. The picture you see above tells this story! If you don’t have confidence in your tests then you are in no better position than a team that has zero tests. Flaky tests will significantly impact your ability to confidently continuously deliver.
